@@ -1,0 +1,98 @@
+:root {
+  /* GreenTrace Color Palette */
+  --color-primary-dark: #14532D;
+  --color-primary-green: #087F5B;
+  --color-emerald: #129467;
+  --color-light-green: #EAF7F0;
+  --color-very-light-green: #F4FBF7;
+  --color-bg: #F6FAF8;
+  --color-white: #FFFFFF;
+  --color-text: #183B2D;
+  --color-secondary-text: #64748B;
+  --color-border: #D6E4DD;
+  --color-error: #DC2626;
+
+  /* Theme mappings for standard and legacy variables */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --bg-app: var(--color-bg);
+  --bg-surface: var(--color-white);
+  --bg-surface-alt: var(--color-very-light-green);
+  --border-light: var(--color-border);
+  --border-focus: var(--color-emerald);
+  
+  --brand-primary: var(--color-primary-green);
+  --brand-primary-hover: #066949;
+  --brand-primary-light: var(--color-light-green);
+  --brand-primary-dark: var(--color-primary-dark);
+  --brand-emerald: var(--color-emerald);
+  
+  --text-dark: var(--color-primary-dark);
+  --text-regular: var(--color-text);
+  --text-muted: var(--color-secondary-text);
+  --text-light: #8FA39A;
+  
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+  
+  --shadow-xs: 0 1px 2px 0 rgba(20, 83, 45, 0.04);
+  --shadow-sm: 0 2px 4px 0 rgba(20, 83, 45, 0.05), 0 1px 2px -1px rgba(20, 83, 45, 0.03);
+  --shadow-md: 0 4px 16px -2px rgba(20, 83, 45, 0.06), 0 2px 6px -2px rgba(20, 83, 45, 0.04);
+  --shadow-lg: 0 12px 28px -6px rgba(20, 83, 45, 0.08), 0 4px 10px -3px rgba(20, 83, 45, 0.04);
+  --shadow-xl: 0 20px 40px -8px rgba(20, 83, 45, 0.12), 0 8px 16px -4px rgba(20, 83, 45, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--color-primary-green);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 0.875rem;
+}
+
+::selection {
+  background-color: var(--color-light-green);
+  color: var(--color-primary-dark);
+}
